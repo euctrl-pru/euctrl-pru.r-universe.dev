@@ -1,5 +1,33 @@
 [
     {
+        "package": "ectrlplot",
+        "url": "https://github.com/euctrl-pru/ectrlplot"
+    },
+    {
+        "package": "pockethostr",
+        "url": "https://github.com/euctrl-pru/pockethostr"
+    },
+    {
+        "package": "pruatlas",
+        "url": "https://github.com/euctrl-pru/pruatlas"
+    },
+    {
+        "package": "trrrj",
+        "url": "https://github.com/euctrl-pru/trrrj"
+    },
+    {
+        "package": "pocketlogR",
+        "url": "https://github.com/euctrl-pru/pocketlogR"
+    },
+    {
+        "package": "airac",
+        "url": "https://github.com/eurocontrol/airac"
+    },
+    {
+        "package": "aviodebris",
+        "url": "https://github.com/euctrl-pru/aviodebris"
+    },
+    {
         "package": "HexAeroR",
         "url": "https://github.com/euctrl-pru/hexaeror"
     },
@@ -10,6 +38,10 @@
     {
         "package": "eurocontrol",
         "url": "https://github.com/eurocontrol/eurocontrol"
+    },
+        {
+        "package": "aiuportal",
+        "url": "https://github.com/euctrl-pru/aiuportal"
     }
 ]
 
