@@ -30,10 +30,6 @@
     {
         "package": "nvctr",
         "url": "https://github.com/euctrl-pru/nvctr"
-    },
-        {
-        "package": "aiuportal",
-        "url": "https://github.com/euctrl-pru/aiuportal"
     }
 ]
 
